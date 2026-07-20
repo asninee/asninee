@@ -23,7 +23,7 @@
     terminal    -  ghostty
     shells      -  [fish, zsh]
 
-    uptime      -  23y
+    uptime      -  24y
 
   
 </pre>
