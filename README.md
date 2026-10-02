@@ -19,7 +19,7 @@
     learning    -  [react, nextjs, c#, go]
     building    -  fullstack apps
 
-    os          -  macOS
+    os          -  [macOS, Debian]
     terminal    -  ghostty
     shells      -  [fish, zsh]
 
