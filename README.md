@@ -20,7 +20,7 @@
     building    -  fullstack apps
 
     os          -  [macOS, Debian]
-    terminal    -  ghostty
+    terminals   -  [rex, ghostty]
     shells      -  [fish, zsh]
 
     uptime      -  24y
